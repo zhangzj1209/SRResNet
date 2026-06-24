@@ -33,11 +33,11 @@ cd SRResNet/
 ## Description 
 Please create several folders in path `/data/SRResNet/`   
 ```
-mkdir -r data           ! used to store training data and validation data
-mkdir -r label          ! used to store training label and validation label
-mkdir -r save           ! used to store train model and predict result
-mkdir -r predict_data   ! used to store prediction data
-mkdir -r predict_label  ! used to store prediction label
+mkdir -p data           # used to store training data and validation data
+mkdir -p label          # used to store training label and validation label
+mkdir -p save           # used to store train model and predict result
+mkdir -p predict_data   # used to store prediction data
+mkdir -p predict_label  # used to store prediction label
 ```
 
 - If you want to use this network to do your work, please modify the contents of `My_Dataset` in `dataset.py`.
